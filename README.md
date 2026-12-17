@@ -1,12 +1,20 @@
 # PresentationMeld Homebrew tap
 
-PresentationMeld is a borderless macOS presenter for HTML slide decks built by AI agents. The signed and notarized app supports Apple silicon and Intel Macs running macOS 14 or later.
+PresentationMeld releases are now distributed through the [shared BradGroux Homebrew tap](https://github.com/BradGroux/homebrew-tap). This repository retains the cask for version 2026.12.16 for existing installations.
+
+For a new installation:
 
 ```sh
-brew tap bradgroux/presentationmeld
-brew install --cask bradgroux/presentationmeld/presentationmeld
+brew tap bradgroux/tap
+brew install --cask bradgroux/tap/presentationmeld
 ```
 
-If Homebrew asks you to trust the cask, run `brew trust --cask bradgroux/presentationmeld/presentationmeld` and retry the installation.
+If you already installed from this tap, reinstall from the shared tap to receive future updates:
 
-See the [PresentationMeld documentation](https://github.com/BradGroux/PresentationMeld#readme) to get started, or download the ZIP from [GitHub Releases](https://github.com/BradGroux/PresentationMeld/releases/latest).
+```sh
+brew tap bradgroux/tap
+brew reinstall --cask bradgroux/tap/presentationmeld
+brew untap bradgroux/presentationmeld
+```
+
+If Homebrew asks you to trust the cask, run `brew trust --cask bradgroux/tap/presentationmeld` and retry. [PresentationMeld documentation](https://github.com/BradGroux/PresentationMeld#readme)
